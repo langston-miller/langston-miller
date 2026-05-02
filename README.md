@@ -1,8 +1,8 @@
-## Hello there! 👋
+# Hello there! 👋
 Hello, my name is Langston Miller.
 I am an up and incoming Computer Science student who is interested in software development and music technology.
 
-# About Me 📝
+## About Me 📝
 Since the year of 2017, I have been mainly programming in my free time.
 
 ## My Skills ⚙️
