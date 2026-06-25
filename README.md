@@ -1,11 +1,11 @@
 # Hello there! 👋
 Hello, my name is Langston Miller.
-I am an up and incoming Computer Science student who is interested in software development and music technology.
+I am an Computer Science student who is interested in software development and music technology.
 
 ## About Me 📝
-Since the year of 2017, I have been mainly programming in my free time.
+Starting in June of 2017, I started out programming in my free time. As time progressed, I learned to build my skills by learning other programming languages and expanding on my previous skills.
 
-## My Skills ⚙️
+## Programming Language Exprience ⚙️
 - ☕📃 JavaScript **(2017-Present)**
 <br>This is the main programming language that I commonly use.
 - 🐍 Python **(2019-Present)**
